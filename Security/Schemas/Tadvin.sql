@@ -1,0 +1,3 @@
+CREATE SCHEMA [Tadvin]
+AUTHORIZATION [dbo]
+GO

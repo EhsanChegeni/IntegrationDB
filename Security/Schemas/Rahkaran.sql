@@ -1,0 +1,3 @@
+CREATE SCHEMA [Rahkaran]
+AUTHORIZATION [dbo]
+GO
